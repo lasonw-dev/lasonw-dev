@@ -1,84 +1,34 @@
-# 👋 Hi, I'm Luong Anh Son
+<h1 align="center">👋 Hi, I'm Luong Anh Son</h1>
+<h3 align="center">Java Backend Developer</h3>
 
-### Java Backend Developer | IT Student
-
-Welcome to my GitHub profile! I'm a third-year Information Technology student at the University of Transport and Communications, interested in software development, especially Java Backend Development.
-
-I enjoy learning new technologies, building projects, and improving my programming skills.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,docker,postman,idea,vscode,ubuntu" alt="Tech stack" />
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- **Full Name:** Luong Anh Son
-- **Major:** Information Technology
-- **University:** University of Transport and Communications
-- **Education:** Graduated from FPT Polytechnic College (Good)
-- **Current Year:** Third-year student
-- **Expected Graduation:** 2028
-- **Career Orientation:** Java Backend Developer
-- **Location:** Vietnam
+- 🎓 IT student at the **University of Transport and Communications** (expected 2028)
+- 🏫 Graduated from **FPT Polytechnic College** (Good)
+- 💻 Interested in software development, especially **Java backend development**
+- 🌱 I enjoy learning new technologies, building projects, and improving my programming skills
+- 📍 Vietnam
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack
 
-### Programming Language
+- **Backend:** Java (OOP, Collections, Exception Handling), Spring Boot, Spring MVC, Spring Data JPA, Hibernate / JPA, RESTful API
+- **Database:** MySQL, SQL, Database Design, CRUD Operations
+- **Tools:** Git & GitHub, IntelliJ IDEA, VS Code, Postman, Docker, Ubuntu Linux
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java" alt="Java" />
-</p>
-
-- Java Core
-- Object-Oriented Programming (OOP)
-- Collections
-- Exception Handling
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring" alt="Spring" />
-</p>
-
-- Spring Boot
-- Spring MVC
-- Spring Data JPA
-- RESTful API
-- Hibernate / JPA
-
-### Database
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
-</p>
-
-- MySQL
-- SQL
-- Database Design
-- CRUD Operations
-
-### Tools & Development Environment
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,docker,ubuntu" alt="Development tools" />
-</p>
-
-- Git & GitHub
-- IntelliJ IDEA
-- Visual Studio Code
-- Postman
-- Docker
-- Ubuntu Linux
-  
 ---
 
 ## 📫 Connect With Me
 
-- **GitHub:** [Luong Anh Son](https://github.com/YOUR_USERNAME)
-- **Email:** anhsonw24@gmail.com
+[![Email](https://img.shields.io/badge/Email-anhsonw24%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anhsonw24@gmail.com)
 
 ---
 
-⭐ Thank you for visiting my GitHub profile!
-
-Feel free to explore my repositories and connect with me.
+<p align="center">⭐ Thanks for visiting my profile! Feel free to explore my repositories.</p>
