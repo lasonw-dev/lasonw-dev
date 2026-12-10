@@ -2,7 +2,7 @@
 <h3 align="center">Java Backend Developer</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,docker,postman,idea,vscode,ubuntu" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,oracle,git,github,docker,postman,idea,vscode,ubuntu" alt="Tech stack" />
 </p>
 
 ---
@@ -20,7 +20,7 @@
 ## 🛠️ Tech Stack
 
 - **Backend:** Java (OOP, Collections, Exception Handling), Spring Boot, Spring MVC, Spring Data JPA, Hibernate / JPA, RESTful API
-- **Database:** MySQL, SQL, Database Design, CRUD Operations
+- **Database:** MySQL, OracleSQL, Database Design, CRUD Operations
 - **Tools:** Git & GitHub, IntelliJ IDEA, VS Code, Postman, Docker, Ubuntu Linux
 
 ---
