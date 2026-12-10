@@ -2,7 +2,7 @@
 <h3 align="center">Java Backend Developer</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,oracle,git,github,docker,postman,idea,vscode,ubuntu" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,docker,postman,idea,vscode,ubuntu" alt="Tech stack" />
 </p>
 
 ---
